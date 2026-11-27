@@ -94,7 +94,7 @@ export const EducationPage = ({ setCurrentView }) => {
         </div>
 
         <img
-          src="/images/education_curriculum_m.webp" width="1123" height="2105" decoding="async"
+          src="/images/education_curriculum_m_v2.webp" width="1123" height="2105" decoding="async"
           alt="Spark, Creator, Innovator and Master level curriculum examples"
           className="sm:hidden w-full h-auto mb-16 select-none pointer-events-none"
         />
@@ -106,8 +106,8 @@ export const EducationPage = ({ setCurrentView }) => {
             className="w-full h-auto object-contain select-none pointer-events-none"
           />
           <img
-            src="/images/education_curriculum_2.webp" width="2000" height="1076" decoding="async" loading="lazy"
-            alt="Innovator (age 12-14) and Master (age 15+) level curriculum examples"
+            src="/images/education_curriculum_2_v2.webp" width="2000" height="1076" decoding="async" loading="lazy"
+            alt="Innovator (age 12-14) and Master (age 15-17) level curriculum examples"
             className="w-full h-auto object-contain select-none pointer-events-none"
           />
         </div>
